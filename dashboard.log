@@ -1,0 +1,7 @@
+Starting E-commerce Analytics Dashboard...
+Dashboard will be available at: http://localhost:8050
+Make sure the API server is running at http://localhost:5000
+Dash is running on http://0.0.0.0:8050/
+
+ * Serving Flask app 'dashboard'
+ * Debug mode: on

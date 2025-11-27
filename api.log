@@ -1,0 +1,38 @@
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 778-771-795
+(15949) wsgi starting up on http://0.0.0.0:5000
+(15949) accepted ('127.0.0.1', 44242)
+127.0.0.1 - - [21/Nov/2025 16:09:43] "GET /status HTTP/1.1" 200 766 0.001604
+(15949) accepted ('127.0.0.1', 44248)
+127.0.0.1 - - [21/Nov/2025 16:09:43] "GET /status HTTP/1.1" 200 766 0.000775
+(15949) accepted ('127.0.0.1', 44260)
+127.0.0.1 - - [21/Nov/2025 16:09:43] "GET /metrics/current HTTP/1.1" 200 656 0.001093
+(15949) accepted ('127.0.0.1', 44264)
+127.0.0.1 - - [21/Nov/2025 16:09:43] "GET /validation/quality HTTP/1.1" 200 2423 0.021984
+(15949) accepted ('127.0.0.1', 44270)
+127.0.0.1 - - [21/Nov/2025 16:09:43] "GET /trust/scores HTTP/1.1" 200 4073 0.005860
+(15949) accepted ('127.0.0.1', 44280)
+127.0.0.1 - - [21/Nov/2025 16:09:43] "GET /anomalies HTTP/1.1" 200 339 0.000742
+(15949) accepted ('127.0.0.1', 44292)
+127.0.0.1 - - [21/Nov/2025 16:09:43] "GET /audit/logs HTTP/1.1" 200 62294 0.008219
+(15949) accepted ('127.0.0.1', 44300)
+127.0.0.1 - - [21/Nov/2025 16:09:43] "GET /audit/summary HTTP/1.1" 200 3875 0.040730
+(15949) accepted ('127.0.0.1', 44312)
+127.0.0.1 - - [21/Nov/2025 16:09:43] "GET /metrics/historical?hours=24&limit=50 HTTP/1.1" 404 217 0.000508
+(15949) accepted ('127.0.0.1', 56396)
+(15949) accepted ('127.0.0.1', 44906)
+Starting E-commerce Analytics Platform API...
+API will be available at: http://localhost:5000
+WebSocket endpoint for real-time updates: ws://localhost:5000
+
+Available endpoints:
+- GET /status - System status
+- GET /metrics/current - Current metrics
+- GET /metrics/historical - Historical data
+- GET /validation/quality - Data quality
+- GET /trust/scores - Trust scores
+- GET /anomalies - Anomaly detection
+- GET /audit/logs - Audit logs
+- POST /analytics/start - Start analytics
+- POST /analytics/stop - Stop analytics

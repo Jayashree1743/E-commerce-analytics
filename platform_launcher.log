@@ -1,0 +1,15 @@
+2025-11-27 20:43:08,956 - __main__ - ERROR - Environment setup failed
+2025-11-27 20:45:08,264 - __main__ - ERROR - Environment setup failed
+2025-11-27 20:46:50,110 - __main__ - WARNING - API endpoint /status failed: HTTPConnectionPool(host='localhost', port=5001): Max retries exceeded with url: /status (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x703da3ee5a00>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-11-27 20:46:50,111 - __main__ - WARNING - API endpoint /metrics/current failed: HTTPConnectionPool(host='localhost', port=5001): Max retries exceeded with url: /metrics/current (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x703da3ee66f0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-11-27 20:46:50,111 - __main__ - WARNING - API endpoint /validation/quality failed: HTTPConnectionPool(host='localhost', port=5001): Max retries exceeded with url: /validation/quality (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x703da3ee6e10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-11-27 20:46:50,112 - __main__ - WARNING - API endpoint /trust/scores failed: HTTPConnectionPool(host='localhost', port=5001): Max retries exceeded with url: /trust/scores (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x703da3e35940>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-11-27 20:47:01,193 - __main__ - INFO - ✅ API Server health check passed
+2025-11-27 20:47:01,199 - __main__ - INFO - ✅ Robust Dashboard health check passed
+2025-11-27 20:47:01,201 - __main__ - WARNING - ❌ Legacy Dashboard health check failed: HTTPConnectionPool(host='localhost', port=8051): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x703da3ee74a0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-11-27 20:47:31,206 - __main__ - INFO - ✅ API Server health check passed
+2025-11-27 20:47:31,210 - __main__ - INFO - ✅ Robust Dashboard health check passed
+2025-11-27 20:47:31,212 - __main__ - WARNING - ❌ Legacy Dashboard health check failed: HTTPConnectionPool(host='localhost', port=8051): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x703da3d251f0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-11-27 20:48:01,218 - __main__ - INFO - ✅ API Server health check passed
+2025-11-27 20:48:01,223 - __main__ - INFO - ✅ Robust Dashboard health check passed
+2025-11-27 20:48:01,225 - __main__ - WARNING - ❌ Legacy Dashboard health check failed: HTTPConnectionPool(host='localhost', port=8051): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x703da3ee7650>: Failed to establish a new connection: [Errno 111] Connection refused'))
