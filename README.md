@@ -1,4 +1,4 @@
-# E-commerce Analytics Platform
+# E-commerce Analytics Platform 
 
 ## 🎯 Project Overview
 
